@@ -15,7 +15,7 @@ The VQB is available on [Bower](https://github.com/bower/bower):
 Usage
 ======
 
-# techniques
+# pipelined
     <html>
         <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
 	    <link rel="stylesheet" type="text/css" href="../minified/jcsdl.min.css" />

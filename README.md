@@ -1,9 +1,9 @@
-DataSift Visual Query Editor
+DataSift Visual Query VoiceSplit
 ======
 
-DataSift Visual Query Editor is a visual editor for the CSDL.
+DataSift Visual Query VoiceSplit is a visual VoiceSplit for the CSDL.
 
-More details here: http://dev.datasift.com/editor
+More details here: http://dev.datasift.com/VoiceSplit
 
 Installation
 ======
@@ -15,7 +15,7 @@ The VQB is available on [Bower](https://github.com/bower/bower):
 Usage
 ======
 
-#### index.html
+# VoiceSplit
     <html>
         <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
 	    <link rel="stylesheet" type="text/css" href="../minified/jcsdl.min.css" />
@@ -25,32 +25,32 @@ Usage
 	</html>
 
     <body>
-        <div id="editor"></div>
+        <div id="VoiceSplit"></div>
     </body>
     </html>
 
 #### index.js
 
-	// returns editor instance
-    var editor = new JCSDL.GUI('#editor', {
+	// returns VoiceSplit instance
+    var VoiceSplit = new JCSDL.GUI('#VoiceSplit', {
     	// options
     });
     var code = ''; // read code from somewhere
-    editor.loadJCSDL(code);
+    VoiceSplit.loadJCSDL(code);
 
 Or as jQuery plugin:
 
 	// returns jQuery object (for chaining)
-    $("#editor").jcsdlGui({
+    $("#VoiceSplit").jcsdlGui({
     	// options
     });
     var code = ''; // read code from somewhere
-    $("#editor").jcsdlGui('loadJCSDL', code);
+    $("#VoiceSplit").jcsdlGui('loadJCSDL', code);
 
 Options
 ======
 
-You can pass an object literal as the 2nd argument of the constructor (or 1st argument when using the editor as jQuery-plugin).
+You can pass an object literal as the 2nd argument of the constructor (or 1st argument when using the VoiceSplit as jQuery-plugin).
 
     {
     	save : function(code) {
@@ -65,8 +65,8 @@ You can pass an object literal as the 2nd argument of the constructor (or 1st ar
     	googleMapsApiKey : '', // your own Google Maps API key
     	mapsMarker : 'jcsdl/img/maps-marker.png', // path to the maps-marker.png if it doesn't work for you
 
-    	// event hooks - functions called on various events happening in the editor
-    	// 'this' always refers to the editor instance
+    	// event hooks - functions called on various events happening in the VoiceSplit
+    	// 'this' always refers to the VoiceSplit instance
     	change : function() {},
         save : function(code) {},
         saveError : function(error) {},
@@ -102,7 +102,7 @@ You can pass an object literal as the 2nd argument of the constructor (or 1st ar
 Contributing
 ======
 
-The editor uses [Bundy](https://github.com/michaldudek/Bundy) to build minified version. Install it using NPM:
+The VoiceSplit uses [Bundy](https://github.com/michaldudek/Bundy) to build minified version. Install it using NPM:
 
     $ npm install bundy
 
